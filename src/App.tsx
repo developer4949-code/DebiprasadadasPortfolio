@@ -18,7 +18,7 @@ const projects = [
 const skillGroups = [
   { title: 'Interfaces', icon: Code2, items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Material UI'] },
   { title: 'Systems', icon: Server, items: ['Java', 'Spring Boot', 'RESTful APIs', 'JWT', 'MVC Architecture'] },
-  { title: 'Cloud & data', icon: Database, items: ['AWS', 'Firebase', 'MySQL', 'MongoDB', 'Docker', 'Kafka', 'GitHub Actions'] },
+  { title: 'AI, cloud & data', icon: Database, items: ['LLM', 'AI', 'Machine Learning', 'RAG', 'Generative AI', 'AWS', 'Firebase', 'MySQL', 'MongoDB', 'Docker', 'Kafka', 'GitHub Actions'] },
 ] as const;
 const certifications = [['AWS Cloud Practitioner Essentials', 'AWS Skill Builder', 'DEC 2025'], ['AWS Cloud Quest: Cloud Practitioner', 'AWS Training & Certification', 'DEC 2025'], ['Spring Boot REST API Development', 'Spring Academy', '2024'], ['Complete Android Oreo Developer Course', 'Udemy', '2023']] as const;
 const fadeUp = { hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } } };

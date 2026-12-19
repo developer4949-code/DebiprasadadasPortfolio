@@ -7,7 +7,7 @@ import SkillIcon from './components/SkillIcon';
 
 const resumeUrl = 'https://drive.google.com/file/d/1nQzdzzTPedAhdAlc9-904MtEFX5g6pUe/view?usp=sharing';
 const navItems = [{ label: 'Signal', id: 'hero' }, { label: 'Story', id: 'story' }, { label: 'Builds', id: 'projects' }, { label: 'Toolkit', id: 'skills' }, { label: 'Contact', id: 'contact' }] as const;
-const projects = const projects = [
+const projects = [
   {
     title: 'Mnemosyne',
     type: 'AI memory infrastructure',

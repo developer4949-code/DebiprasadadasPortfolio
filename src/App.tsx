@@ -7,14 +7,72 @@ import SkillIcon from './components/SkillIcon';
 
 const resumeUrl = 'https://drive.google.com/file/d/1nQzdzzTPedAhdAlc9-904MtEFX5g6pUe/view?usp=sharing';
 const navItems = [{ label: 'Signal', id: 'hero' }, { label: 'Story', id: 'story' }, { label: 'Builds', id: 'projects' }, { label: 'Toolkit', id: 'skills' }, { label: 'Contact', id: 'contact' }] as const;
-const projects = [
-  { title: 'Mnemosyne', type: 'AI memory infrastructure', description: 'A persistent memory layer for LLMs that turns forgetful conversations into context-rich collaboration.', tech: ['Python', 'FastAPI', 'Qdrant', 'Redis'], githubUrl: 'https://github.com/developer4949-code/mnemosyne', signal: 'Gives assistants a hippocampus.' },
-  { title: 'Torrent', type: 'Distributed execution engine', description: 'An event-driven job platform for massive workloads, designed around resilient microservices and real-time fleet tracking.', tech: ['Spring Boot', 'Kafka', 'gRPC', 'PostgreSQL'], githubUrl: 'https://github.com/developer4949-code/Torrent', signal: 'Makes heavy work feel weightless.' },
-  { title: 'Stock Alert App', type: 'Cloud financial platform', description: 'A real-time mobile alert system that pairs market signals with sentiment analysis and automated notifications.', tech: ['Kotlin', 'Compose', 'AWS', 'DynamoDB'], githubUrl: 'https://github.com/developer4949-code/stock-alert-app', signal: 'Turns noisy data into a nudge.' },
-  { title: 'Fill It', type: 'Logistics coordination', description: 'A real-time tanker ride-matching backend that connects geolocation logic, lifecycle management and people.', tech: ['Java', 'Spring Boot', 'Firebase', 'Docker'], githubUrl: 'https://github.com/developer4949-code/FILL-IT-App', signal: 'Moves the right thing to the right place.' },
-  { title: 'ISMS', type: 'Institution operating system', description: 'A role-aware academic platform with 50+ APIs, document workflows and computer-vision assisted administration.', tech: ['Java 21', 'Spring Boot', 'Firebase', 'OpenCV'], githubUrl: 'https://github.com/developer4949-code/ISMS-Fullstack', signal: 'Replaces admin friction with flow.' },
-  { title: 'SuchnaSangam', type: 'Civic technology', description: 'A grievance and district-alert platform built to make public communication visible, accountable and faster.', tech: ['Java', 'Cloud APIs', 'Docker', 'Firebase'], githubUrl: 'https://github.com/developer4949-code/Suchna-Sangam-Fullstack', signal: 'Makes a citizen’s voice travel.' },
-] as const;
+const projects = const projects = [
+  {
+    title: 'Mnemosyne',
+    type: 'AI memory infrastructure',
+    description: 'A persistent memory layer for LLMs that turns forgetful conversations into context-rich collaboration.',
+    tech: ['Python', 'FastAPI', 'Qdrant', 'Redis'],
+    githubUrl: 'https://github.com/developer4949-code/mnemosyne',
+    signal: 'Gives assistants a hippocampus.'
+  },
+  {
+    title: 'RepoMind',
+    type: 'AI-powered codebase intelligence',
+    description: 'A retrieval-augmented codebase assistant that answers repository questions using hybrid BM25 and vector search, with source-grounded responses and citations.',
+    tech: ['Python', 'RAG', 'LangChain', 'ChromaDB', 'BM25', 'Streamlit', 'Groq'],
+    githubUrl: 'https://github.com/developer4949-code/Repomind',
+    signal: 'Makes every codebase explain itself.'
+  },
+  {
+  title: 'LearnScreen',
+  type: 'AI-powered screening & RAG assessment',
+  description: 'An AI-assisted screening platform combining rule-based assessment with retrieval-augmented generation to produce grounded reports for early ADHD and Dyslexia risk indicators.',
+  tech: ['Python', 'Streamlit', 'FAISS', 'Sentence-Transformers', 'Groq', 'RAG'],
+  githubUrl: 'https://github.com/developer4949-code/LearnScreen',
+  signal: 'Turns assessment data into meaningful insights.'
+},
+  {
+    title: 'Zerify',
+    type: 'Privacy-preserving identity verification',
+    description: 'A secure KYC platform built with FastAPI and AWS infrastructure, featuring JWT authentication, role-based access control, and privacy-focused identity verification.',
+    tech: ['Next.js', 'FastAPI', 'AWS EC2', 'AWS ECS', 'CloudFront', 'Firebase'],
+    githubUrl: 'https://github.com/developer4949-code/Zerify',
+    signal: 'Makes digital trust more private.'
+  },
+  {
+    title: 'Torrent',
+    type: 'Distributed execution engine',
+    description: 'An event-driven job platform for massive workloads, designed around resilient microservices and real-time fleet tracking.',
+    tech: ['Spring Boot', 'Kafka', 'gRPC', 'PostgreSQL'],
+    githubUrl: 'https://github.com/developer4949-code/Torrent',
+    signal: 'Makes heavy work feel weightless.'
+  },
+  {
+    title: 'Fill It',
+    type: 'Logistics coordination',
+    description: 'A real-time tanker ride-matching backend that connects geolocation logic, lifecycle management and people.',
+    tech: ['Java', 'Spring Boot', 'Firebase', 'Docker'],
+    githubUrl: 'https://github.com/developer4949-code/FILL-IT-App',
+    signal: 'Moves the right thing to the right place.'
+  },
+  {
+    title: 'ISMS',
+    type: 'Institution operating system',
+    description: 'A role-aware academic platform with 50+ APIs, document workflows and computer-vision assisted administration.',
+    tech: ['Java 21', 'Spring Boot', 'Firebase', 'OpenCV'],
+    githubUrl: 'https://github.com/developer4949-code/ISMS-Fullstack',
+    signal: 'Replaces admin friction with flow.'
+  },
+  {
+    title: 'SuchnaSangam',
+    type: 'Civic technology',
+    description: 'A grievance and district-alert platform built to make public communication visible, accountable and faster.',
+    tech: ['Java', 'Cloud APIs', 'Docker', 'Firebase'],
+    githubUrl: 'https://github.com/developer4949-code/Suchna-Sangam-Fullstack',
+    signal: 'Makes a citizen’s voice travel.'
+  },
+]; as const;
 const skillGroups = [
   { title: 'Interfaces', icon: Code2, items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Material UI'] },
   { title: 'Systems', icon: Server, items: ['Java', 'Spring Boot', 'RESTful APIs', 'JWT', 'MVC Architecture'] },

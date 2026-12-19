@@ -72,7 +72,7 @@ const projects = [
     githubUrl: 'https://github.com/developer4949-code/Suchna-Sangam-Fullstack',
     signal: 'Makes a citizen’s voice travel.'
   },
-]; as const;
+] as const;
 const skillGroups = [
   { title: 'Interfaces', icon: Code2, items: ['React.js', 'JavaScript (ES6+)', 'HTML5', 'CSS3', 'Material UI'] },
   { title: 'Systems', icon: Server, items: ['Java', 'Spring Boot', 'RESTful APIs', 'JWT', 'MVC Architecture'] },
